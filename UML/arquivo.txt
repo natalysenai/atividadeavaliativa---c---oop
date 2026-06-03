@@ -1,0 +1,53 @@
+<<interface>>
+IRotina
+
++ Executar() : void
++ ObterDescricao() : string
+
+                
+                 implementa
+
+<<abstract>>
+RotinaBase
+
++ Nome : string
++ DataCriacao : DateTime
+
++ ExibirCabecalho() : void
++ Executar() : void
++ ObterDescricao() : string
+
+                
+                 herança
+
+LimpezaTemp
+- quantidadeArquivos : int
+- log : GerenciadorLogs
++ Executar()
+
+MonitorMemoria
+- usoMemoria : double
+- log : GerenciadorLogs
++ Executar()
+
+BackupRotina
+- origem : string
+- destino : string
+- log : GerenciadorLogs
++ Executar()
+
+OrganizadorArquivos
+- log : GerenciadorLogs
++ Executar()
+
+DiagnosticoSistema
+- log : GerenciadorLogs
++ Executar()
+
+
+GerenciadorLogs
+
+- logs : List<string>
+
++ AdicionarLog() : void
++ MostrarLogs() : void
